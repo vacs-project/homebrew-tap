@@ -1,9 +1,9 @@
 cask "vacs" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.0.1"
-  sha256 arm:   "ee46d0a32a3e207e1f8361479af494e5e6eea86e71fe3b29dfc0f97c22b6c892",
-         intel: "0e71c333410d7988c7297b22eb248126d5ba98f1cce30f031f3e26f626dde818"
+  version "3.1.0"
+  sha256 arm:   "4dfc4b402b31066635579aaf5d41f1fc73ef0bca9205d2aafe43b957d04aa91d",
+         intel: "eb3052ae5c8e9a68e7aeef26b043afa24dd436fd02093cd0f36c425e694806b3"
 
   url "https://github.com/vacs-project/vacs/releases/download/vacs-client-v#{version}/vacs_#{version}_#{arch}.dmg",
       verified: "github.com/vacs-project/vacs/"
