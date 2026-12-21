@@ -6,7 +6,7 @@ Homebrew tap for vacs - the VATSIM ATC Communication System.
 
 `brew install --cask vacs-project/tap/vacs`
 
-Or `brew tap vacs-project/tap` and then `brew install --cask vacs`.
+Or `brew tap vacs-project/tap`, `brew trust --cask vacs-project/tap/vacs` and then `brew install --cask vacs`.
 
 ## Documentation
 
